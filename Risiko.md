@@ -1,1 +1,0 @@
-Applicazione desktop che permette di giocare a Risiko in locale a un gruppo di utenti. L'applicazione prevede la possibilità di avere anche giocatori artificiali.

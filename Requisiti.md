@@ -23,4 +23,4 @@ Il sistema software deve
 * Il software deve essere consegnato nei limiti previsti dal regolamento del corso di informatica II con annessa documentazione richiesta.
 ****
 # Requisiti di Dominio
-*  [[Regole del gioco]] https://github.com/elisa2995/Progetto-B/wiki/Regole-del-gioco
+*  [[Regole del gioco]] 
